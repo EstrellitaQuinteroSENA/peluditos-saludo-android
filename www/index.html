@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peluditos EQ - Saludo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background-color: #f4f6f9;
+      text-align: center;
+      padding: 20px;
+    }
+    .card {
+      background: #ffffff;
+      padding: 28px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      max-width: 360px;
+      width: 100%;
+    }
+    button {
+      margin-top: 16px;
+      padding: 10px 18px;
+      font-size: 15px;
+      border: none;
+      border-radius: 8px;
+      background-color: #2b6cb0;
+      color: #fff;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1 id="mensaje">¡Hola! Bienvenido a Peluditos EQ</h1>
+    <p id="submensaje">Aplicación móvil de prueba.</p>
+    <button onclick="cambiarMensaje()">Cambiar mensaje</button>
+  </div>
+
+  <script>
+    function cambiarMensaje() {
+      document.getElementById("mensaje").textContent = "¡Hola desde Android!";
+      document.getElementById("submensaje").textContent = "Primera app compilada con éxito.";
+    }
+  </script>
+</body>
+</html>

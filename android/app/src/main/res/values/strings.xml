@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Peluditos Saludo</string>
+    <string name="title_activity_main">Peluditos Saludo</string>
+    <string name="package_name">com.peluditoseq.saludo</string>
+    <string name="custom_url_scheme">com.peluditoseq.saludo</string>
+</resources>
